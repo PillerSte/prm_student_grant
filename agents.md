@@ -42,18 +42,19 @@ Einschätzungen bitte nach den Kriterien:
 |-------|--------------------------------------------|---------------------|
 | Design eines Plugin-Systems für standortspezifische Erweiterungen | Das wäre m.M. gut und wichtig              |                     |
 | Strategie für Data-Sync zwischen verteilten Instanzen | nachrangig                                 |                     |
-| Evaluation von Microservices vs. Monolith für dieses Szenario | Spannende Frage                            |                     |
-| Entwicklung eines Governance-Modells für dezentrale OSS-Entwicklung | Wichtiges Thema                            |                     |
-| Automatisierte Code-Qualitäts-Sicherung und Review-Prozesse | Wäre dann auch gut                         |                     |
-| Konzept für Datenbank-Schema-Evolution ohne Downtime | Wäre hier wahrscheinlich nicht soo wichtig |                     |
+| Evaluation von Microservices vs. Monolith für dieses Szenario | Spannende Frage                            | Konzept             |
+| Entwicklung eines Governance-Modells für dezentrale OSS-Entwicklung | Wichtiges Thema                            | Konzept             |
+| Automatisierte Code-Qualitäts-Sicherung und Review-Prozesse | Wäre dann auch gut                         | --                  |
+| Konzept für Datenbank-Schema-Evolution ohne Downtime | Wäre hier wahrscheinlich nicht soo wichtig | --     raus         |
 
 
 ## Alternative Anstellung als SHK 
 
 Falls sich eine Entwicklung über das Konzept Abschlussarbeiten nicht anbietet, besteht die Möglichkeit einer direkten Anstellung als SHK.
+Lehrpraxenmodul
 
 ### Rahmenbedingungen
- - Studensatz von 15,20€
+ - Stundensatz von 15,20€
  - theoretisch maximal 19h die Woche
  - Mindestanstellungsdauer von 1 Jahr
 
